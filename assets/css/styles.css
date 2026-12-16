@@ -78,7 +78,7 @@ a:hover { text-decoration-thickness: 2px; }
 }
 .brand { display: flex; flex-direction: column; gap: 4px; text-decoration: none; }
 .brand-name { font-size: 18px; font-stretch: 125%; letter-spacing: 0.14em; }
-.brand-sub { font-family: var(--mono); font-size: 12px; font-weight: 300; letter-spacing: 0.04em; color: var(--muted-dark); }
+.brand-sub { font-size: 12px; font-weight: 400; font-stretch: 125%; letter-spacing: 0.08em; text-transform: uppercase; color: var(--paper); }
 
 .nav ul {
   display: flex; flex-wrap: wrap; gap: 0 28px;
