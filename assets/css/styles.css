@@ -141,7 +141,7 @@ a:hover { text-decoration-thickness: 2px; }
 /* ---------- Home: hero ---------- */
 .hero { padding: clamp(40px, 6vw, 64px) 0 var(--section); }
 .display {
-  font-size: clamp(2.5rem, 11.4vw, 8.5rem); font-weight: 300; font-stretch: 125%;
+  font-size: min(8.5rem, calc((min(100vw, var(--max)) - 2 * var(--pad)) / 8.9)); font-weight: 300; font-stretch: 125%;
   letter-spacing: 0.04em; line-height: 1;
 }
 .hero-grid { display: flex; flex-wrap: wrap; align-items: flex-end; gap: 40px 56px; margin-top: 40px; }
@@ -164,21 +164,19 @@ a:hover { text-decoration-thickness: 2px; }
    hero fits without scrolling. Very tall screens keep the stacked layout. */
 @media (min-width: 1024px) and (max-height: 1100px) {
   .hero {
+    --art-w: min(620px, 46vw, calc((100svh - 175px) * 1.1707));
     display: grid;
     grid-template-columns: minmax(0, 1fr) auto;
     grid-template-rows: auto 1fr;
     grid-template-areas: "title art" "info art";
     column-gap: 56px;
-    padding: 40px 0 56px;
+    padding: 32px 0 48px;
   }
   .hero-grid { display: contents; }
-  .display { grid-area: title; font-size: min(5.8vw, 5.25rem); }
+  /* Headline is sized to the space left of the artwork (the word is ~8.7em wide). */
+  .display { grid-area: title; font-size: calc((min(100vw, var(--max)) - 120px - var(--art-w)) / 9); }
   .hero-info { grid-area: info; align-self: end; padding-bottom: 8px; }
-  .hero-art {
-    grid-area: art;
-    width: min(600px, 48vw, calc((100svh - 190px) * 1.1707));
-    min-width: 360px;
-  }
+  .hero-art { grid-area: art; width: var(--art-w); min-width: 360px; }
 }
 
 /* ---------- Split sections: label column + content ---------- */
