@@ -225,10 +225,10 @@ a:hover { text-decoration-thickness: 2px; }
 .band { background: var(--ink); color: var(--paper); }
 .band .wrap {
   display: flex; flex-wrap: wrap; align-items: flex-end; justify-content: space-between;
-  gap: 24px 56px; padding-top: clamp(48px, 7vw, 72px); padding-bottom: clamp(40px, 6vw, 64px);
+  gap: 24px 56px; padding-top: clamp(28px, 4vw, 40px); padding-bottom: clamp(32px, 4vw, 48px);
 }
-.band-text { flex: 1 1 520px; display: flex; flex-direction: column; gap: 20px; }
-.page-title { font-size: clamp(2rem, 5vw, 4.5rem); font-weight: 300; font-stretch: 125%; letter-spacing: 0.04em; line-height: 1; }
+.band-text { flex: 1 1 520px; display: flex; flex-direction: column; gap: 14px; }
+.page-title { font-size: clamp(1.75rem, 3.6vw, 3.25rem); font-weight: 300; font-stretch: 125%; letter-spacing: 0.04em; line-height: 1; }
 .band-intro { max-width: 640px; font-family: var(--mono); font-size: 14px; font-weight: 300; line-height: 1.6; color: var(--muted-dark); }
 
 .chips { display: flex; flex-wrap: wrap; gap: 8px; font-family: var(--mono); font-size: 13px; letter-spacing: 0.06em; text-transform: uppercase; }
