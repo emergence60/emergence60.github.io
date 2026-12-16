@@ -164,19 +164,22 @@ a:hover { text-decoration-thickness: 2px; }
    hero fits without scrolling. Very tall screens keep the stacked layout. */
 @media (min-width: 1024px) and (max-height: 1100px) {
   .hero {
-    --art-w: min(620px, 46vw, calc((100svh - 175px) * 1.1707));
+    /* Headline size, content width, and artwork width.
+       The artwork may tuck its empty top-left corner (about 11% of its width)
+       under the end of the headline; it never reaches the letters' area beyond that. */
+    --fs: min(74px, 5.6vw);
+    --content: calc(min(100vw, var(--max)) - 64px);
+    --art-w: min(760px, calc((100svh - 150px) * 1.1707), calc((var(--content) - var(--fs) * 8.71) / 0.82));
     display: grid;
-    grid-template-columns: minmax(0, 1fr) auto;
+    grid-template-columns: minmax(0, 1fr) var(--art-w);
     grid-template-rows: auto 1fr;
     grid-template-areas: "title art" "info art";
-    column-gap: 56px;
     padding: 32px 0 48px;
   }
   .hero-grid { display: contents; }
-  /* Headline is sized to the space left of the artwork (the word is ~8.7em wide). */
-  .display { grid-area: title; font-size: calc((min(100vw, var(--max)) - 120px - var(--art-w)) / 9); }
-  .hero-info { grid-area: info; align-self: end; padding-bottom: 8px; }
-  .hero-art { grid-area: art; width: var(--art-w); min-width: 360px; }
+  .display { grid-area: title; font-size: var(--fs); white-space: nowrap; position: relative; z-index: 1; }
+  .hero-info { grid-area: info; align-self: end; padding: 0 56px 8px 0; }
+  .hero-art { grid-area: art; width: var(--art-w); align-self: end; }
 }
 
 /* ---------- Split sections: label column + content ---------- */
