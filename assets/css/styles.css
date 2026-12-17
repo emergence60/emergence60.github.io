@@ -270,12 +270,8 @@ a:hover { text-decoration-thickness: 2px; }
 .notice-title { font-size: clamp(17px, 1.4vw, 20px); font-stretch: 125%; line-height: 1.35; }
 .notice-body { max-width: 900px; display: flex; flex-direction: column; gap: 12px; font-size: 16px; line-height: 1.6; color: var(--text-light); }
 .notice-body strong { font-weight: 600; color: var(--ink); }
-.notice-body em { font-style: italic; }
 .notice-request { display: flex; flex-direction: column; gap: 12px; margin-top: 6px; padding-top: 18px; border-top: 1px solid var(--line-light); }
 .notice-request .label { font-size: 12px; }
-.checklist { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 300px), 1fr)); gap: 8px 32px; color: var(--ink); }
-.checklist li { display: flex; align-items: flex-start; gap: 12px; }
-.checklist li::before { content: ""; flex: none; width: 11px; height: 11px; margin-top: 0.42em; border: 1px solid var(--ink); }
 .placeholder { background: var(--yellow); color: var(--ink); padding: 0 4px; }
 
 .text-lg { font-size: clamp(16px, 0.9rem + 0.3vw, 18px); line-height: 1.6; }
