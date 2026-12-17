@@ -268,7 +268,8 @@ a:hover { text-decoration-thickness: 2px; }
   padding: clamp(20px, 3vw, 28px) clamp(20px, 3vw, 32px); background: #ffffff; border: 1px solid var(--ink);
 }
 .notice-title { flex: 0 1 320px; font-size: 18px; font-stretch: 125%; line-height: 1.35; }
-.notice p:last-child { flex: 1 1 480px; font-size: 16px; line-height: 1.6; color: var(--text-light); }
+.notice-body { flex: 1 1 480px; display: flex; flex-direction: column; gap: 12px; font-size: 16px; line-height: 1.6; color: var(--text-light); }
+.notice-body strong { font-weight: 600; color: var(--ink); }
 .placeholder { background: var(--yellow); color: var(--ink); padding: 0 4px; }
 
 .text-lg { font-size: clamp(16px, 0.9rem + 0.3vw, 18px); line-height: 1.6; }
