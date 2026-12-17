@@ -264,13 +264,13 @@ a:hover { text-decoration-thickness: 2px; }
 
 /* ---------- Logistics ---------- */
 .notice {
-  display: flex; flex-direction: column; gap: 14px; margin-top: clamp(32px, 5vw, 56px);
+  display: flex; flex-wrap: wrap; gap: 14px 40px; margin-top: clamp(32px, 5vw, 56px);
   padding: clamp(20px, 3vw, 32px) clamp(20px, 3vw, 36px); background: #ffffff; border: 1px solid var(--ink);
 }
-.notice-title { font-size: clamp(17px, 1.4vw, 20px); font-stretch: 125%; line-height: 1.35; }
-.notice-body { max-width: 900px; display: flex; flex-direction: column; gap: 12px; font-size: 16px; line-height: 1.6; color: var(--text-light); }
+.notice-title { flex: 0 1 300px; font-size: 18px; font-stretch: 125%; line-height: 1.35; text-wrap: balance; }
+.notice-body { flex: 1 1 480px; max-width: 860px; display: flex; flex-direction: column; gap: 12px; font-size: 16px; line-height: 1.6; color: var(--text-light); }
 .notice-body strong { font-weight: 600; color: var(--ink); }
-.notice-request { display: flex; flex-direction: column; gap: 12px; margin-top: 6px; padding-top: 18px; border-top: 1px solid var(--line-light); }
+.notice-request { display: flex; flex-direction: column; gap: 8px; margin-top: 8px; }
 .notice-request .label { font-size: 12px; }
 .placeholder { background: var(--yellow); color: var(--ink); padding: 0 4px; }
 

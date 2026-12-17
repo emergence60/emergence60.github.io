@@ -29,6 +29,11 @@ The program page is hidden for now: it isn't linked anywhere, and search engines
    and on the "Plan your trip" button just below it, change `btn-light` to `btn-outline-light`.
 3. In `program.html`, delete the line `<meta name="robots" content="noindex">`.
 
+## Showing the highlights again
+
+The Highlights list on the home page is hidden too. In `index.html`, delete the line that starts
+`<!-- HIGHLIGHTS: hidden for now` and the line `END HIGHLIGHTS -->`.
+
 ## Updating the program
 
 Open `program.html` and scroll to `window.PROGRAM`. Each session is one line:
