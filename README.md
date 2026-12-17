@@ -16,6 +16,19 @@ assets/js/site.js       Mobile menu and the code that draws the program and comm
 assets/img/             Artwork (960 and 1920 px) and the link-preview image
 ```
 
+## Showing the program page again
+
+The program page is hidden for now: it isn't linked anywhere, and search engines are asked not to list it
+(anyone with the direct link can still open it). To bring it back:
+
+1. In `index.html`, `logistics.html`, `organizers.html` and `program.html`, find this line in the header and delete
+   the `<!--` and `-->` around it:
+   `<!-- <li><a href="program.html">Program</a></li> -->`
+2. In `index.html`, do the same for the button line
+   `<!-- <a class="btn btn-light" href="program.html">View the program</a> -->`,
+   and on the "Plan your trip" button just below it, change `btn-light` to `btn-outline-light`.
+3. In `program.html`, delete the line `<meta name="robots" content="noindex">`.
+
 ## Updating the program
 
 Open `program.html` and scroll to `window.PROGRAM`. Each session is one line:
